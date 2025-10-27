@@ -1,0 +1,17 @@
+# Core dependencies
+openai>=1.0.0
+python-dotenv>=1.0.0
+click>=8.0.0
+
+# Document processing
+PyPDF2>=3.0.0
+python-docx>=0.8.11
+nltk>=3.8
+
+# Optional: Alternative LLM providers
+# anthropic>=0.3.0
+# google-generativeai>=0.3.0
+
+# Development
+pytest>=7.0.0
+black>=22.0.0
