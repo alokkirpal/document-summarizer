@@ -1,14 +1,14 @@
-# Document Summarizer 📄✨
+# Document Summarizer 
 
 An intelligent document summarization tool powered by OpenAI GPT models. Supports multiple document formats and summary styles.
 
 ## Features
 
-- 📄 **Multiple Format Support**: PDF, DOCX, TXT files
-- 🤖 **AI-Powered**: Uses OpenAI GPT models for intelligent summarization
-- 📝 **Multiple Summary Types**: Brief, detailed, bullet points, key points
-- 🔄 **Long Document Handling**: Automatically chunks and processes large documents
-- 💾 **Export Results**: Saves summaries with metadata
+-  **Multiple Format Support**: PDF, DOCX, TXT files
+-  **AI-Powered**: Uses OpenAI GPT models for intelligent summarization
+-  **Multiple Summary Types**: Brief, detailed, bullet points, key points
+-  **Long Document Handling**: Automatically chunks and processes large documents
+-  **Export Results**: Saves summaries with metadata
 
 ## Installation
 
